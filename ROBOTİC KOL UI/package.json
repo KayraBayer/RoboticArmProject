@@ -1,0 +1,13 @@
+{
+  "name": "robot-kol-ui",
+  "version": "1.0.0",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "set ELECTRON_RUN_AS_NODE=&& electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "serialport": "^12.0.0",
+    "vosk-browser": "^0.0.8"
+  }
+}
